@@ -1,0 +1,29 @@
+event_id,company,ticker,sector,announcement_date,layoffs,market_cap_billion,source_url,notes
+EVT-0001,Meta,META,Communication Services,2022-11-09,11000,1500,https://about.fb.com/news/,first major post-pandemic cut
+EVT-0002,Meta,META,Communication Services,2023-03-14,10000,1500,https://about.fb.com/news/,efficiency wave follow-up
+EVT-0003,Amazon,AMZN,Consumer Discretionary,2022-11-14,10000,1900,https://www.aboutamazon.com/news/,corporate and devices reduction
+EVT-0004,Amazon,AMZN,Consumer Discretionary,2023-01-04,18000,1900,https://www.aboutamazon.com/news/,expanded global cuts
+EVT-0005,Alphabet,GOOGL,Communication Services,2023-01-20,12000,2100,https://blog.google/inside-google/,company-wide restructuring
+EVT-0006,Microsoft,MSFT,Technology,2023-01-18,10000,3000,https://blogs.microsoft.com/,roles eliminated across orgs
+EVT-0007,Salesforce,CRM,Technology,2023-01-04,7000,260,https://www.salesforce.com/news/,realignment and facility changes
+EVT-0008,Cisco,CSCO,Technology,2022-11-16,4100,220,https://newsroom.cisco.com/,rebalancing investment priorities
+EVT-0009,Intel,INTC,Technology,2023-10-31,12000,130,https://www.intc.com/news-events/,cost reset and efficiency actions
+EVT-0010,PayPal,PYPL,Financials,2023-01-31,2000,80,https://newsroom.paypal-corp.com/,high-priority program focus
+EVT-0011,Disney,DIS,Communication Services,2023-02-08,7000,190,https://thewaltdisneycompany.com/news/,targeted enterprise restructuring
+EVT-0012,Snap,SNAP,Communication Services,2022-08-31,1300,15,https://investor.snap.com/,cost structure reset
+EVT-0013,Shopify,SHOP,Technology,2023-05-04,2000,90,https://news.shopify.com/,second workforce reduction
+EVT-0014,Ford,F,Consumer Discretionary,2023-08-28,3000,50,https://media.ford.com/,internal operations simplification
+EVT-0015,General Motors,GM,Consumer Discretionary,2023-03-31,500,55,https://media.gm.com/,voluntary program and attrition
+EVT-0016,Citigroup,C,Financials,2024-01-12,20000,150,https://www.citigroup.com/global/news/,multi-year reorganization
+EVT-0017,UPS,UPS,Industrials,2024-01-30,12000,130,https://about.ups.com/us/en/newsroom/,network productivity changes
+EVT-0018,Pfizer,PFE,Health Care,2023-10-13,5000,160,https://www.pfizer.com/news/,cost alignment post-pandemic
+EVT-0019,Peloton,PTON,Consumer Discretionary,2022-08-12,780,2,https://investor.onepeloton.com/,ongoing restructuring cycle
+EVT-0020,Roku,ROKU,Communication Services,2023-03-09,200,9,https://www.roku.com/newsroom/,operating expense controls
+EVT-0021,DocuSign,DOCU,Technology,2024-02-15,400,12,https://investor.docusign.com/,organizational streamlining
+EVT-0022,Warner Bros Discovery,WBD,Communication Services,2022-08-04,700,25,https://wbd.com/news/,post-merger integration cuts
+EVT-0023,eBay,EBAY,Consumer Discretionary,2024-01-23,1000,24,https://investors.ebayinc.com/,focus on strategic categories
+EVT-0024,Zoom,ZM,Technology,2023-02-07,1300,19,https://blog.zoom.us/,efficiency initiatives
+EVT-0025,Twilio,TWLO,Technology,2023-02-13,1500,10,https://www.twilio.com/en-us/blog/,expense and headcount reduction
+EVT-0026,Expedia,EXPE,Consumer Discretionary,2024-02-08,1500,19,https://www.expediagroup.com/newsroom/,reorganization and role elimination
+EVT-0027,Paramount Global,PARA,Communication Services,2024-02-13,800,8,https://ir.paramount.com/news/,operating model reset
+EVT-0028,BlackBerry,BB,Technology,2023-09-27,200,1.7,https://www.blackberry.com/us/en/company/newsroom/,cybersecurity pivot focus
